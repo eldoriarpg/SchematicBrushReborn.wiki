@@ -3,6 +3,8 @@
 All commands provide the information listed below, if you use them without any arguments.
 All commands have a rich tabcompletion which always helps you with building your brush.
 
+For most of the commands you need to know how to define a schematic set. This can be found [here](https://github.com/eldoriarpg/SchematicBrushReborn/wiki/Schematic-Set)
+
 ![space](http://chojo.u.catgirlsare.sexy/yZsxd5nh.png)
 
 ### Schematicbrush
