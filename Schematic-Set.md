@@ -4,7 +4,8 @@ A schematic set consists of a selector and optional modifiers.
 ![space](http://chojo.u.catgirlsare.sexy/yZsxd5nh.png)
 
 #### Selector
-A selector can be several things.
+The selector defines which schematics will be used. you can search for schematic with a name or regex. You can also select schematics inside a directory or use a saved preset.
+The selector is always required and is the first argument to define a schematic set. It is followed by several optional modifiers of the schematics inside the schematic set.
 
 ##### Name
 A name. This will use every schematic which exactly matches this name.
@@ -23,21 +24,19 @@ If you want a broader search you can add a * at the and. This will use every sch
 + For further information I recommend this [site](https://www.regextester.com/)
 
 ##### Directory
-If you are an organized human, you have all your schematics properly sorted in folder.
-You can select all schematics inside a folder with:
+If you are an organized human, you have all your schematics properly sorted in folder. You can select schematics inside a folder or all schematics inside a folder and its sub folders. To select all subfolders simply add a '*' at the end of the folder.
 
 `$<directory>@rotation!flip:weight`
-+ `$tree` - Uses all schematics inside the folder trees
-
-Currently only the direct folder inside the schematics folder is valid. No subfolders of these.
++ `$tree` - Uses all schematics inside the folder tree
++ `$tree*` - Uses all schematics inside the folder tree and it subfolders
 
 ##### Preset
+Presets don't support modifiers. They load schematic sets, which already have modifiers.
 A saved preset can be loaded with:
-`&<preset>@rotation!flip:weight`
+`&<preset>`
 
 #### Modifier
 The modifier are optional. The order doesn't matter.
-
 The entered values will be applied before pasting the schematic.
 
 Every modifier has some explicit values.
