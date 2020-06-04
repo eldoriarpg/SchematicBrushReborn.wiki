@@ -42,7 +42,7 @@ Replace a schematic set with a new schematic set. The id can be found with the i
 `sbrm e <id> <schematic set>`
 
 #### reload
-Reloads the brushs in the schematic.
+Reloads the schematics in the brush.
 Use this if you added new schematics, which match one or more schematic sets in your brush.
 
 `sbrm reload`
