@@ -33,8 +33,8 @@ If you are an organized human, you have all your schematics properly sorted in f
 Presets don't support modifiers. They load schematic sets, which already have modifiers.
 A saved preset can be loaded with:
 
-`p:<preset>` - Selects a preset by the name
-`preset:<preset>` - Selects a preset by the name
++ `p:<preset>` - Selects a preset by the name
++ `preset:<preset>` - Selects a preset by the name
 
 ### Modifier
 The modifier are defined by flags. Dont use a modifier twice. Only the first one will take effect.
