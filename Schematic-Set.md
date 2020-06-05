@@ -17,7 +17,7 @@ If you want a broader search you can add a * at the and. This will use every sch
 + `tree_acacia_01` - This will match the schematic with the name 'tree_acacia_01'
 
 #### Regex
- If you want it more specific you can use a regex too. If you want to use a regex, start with `regex:` or `r`.
+ If you want it more specific you can use a regex too. If you want to use a regex, start with `regex:` or `r:`.
 
 + `regex:tree_.+?` - This will match all schematics that start with tree
 + `r:tree_acacia_[0-9]{1,3}` - This will match all schematics that start with tree_acacia_ and have the number 1-999 at the end.
