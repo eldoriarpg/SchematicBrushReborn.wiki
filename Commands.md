@@ -11,6 +11,7 @@ For most of the commands you need to know how to define a schematic set. This ca
 Alias: `schbr`, `sbr`
 
 Arguments: `<schematic sets...> <flags>`
+
 Permission: `schematicbrush.brush.use`
 
 This command is the core of schematic brush. It allows you to create a schematic brush on a item. You need one or more schematic sets. You can also add some [flags](Brush-Flags) which change the behavior of the brush.
@@ -19,6 +20,7 @@ This command is the core of schematic brush. It allows you to create a schematic
 
 ### SchematicBrushModify
 Alias: `schrbm` `sbrm`
+
 Permission: `schematicbrush.brush.use`
 
 This command allows you to modify your current equiped brush.
