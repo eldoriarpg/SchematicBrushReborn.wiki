@@ -5,8 +5,6 @@ All commands have a rich tabcompletion which always helps you with building your
 
 For most of the commands you need to know how to define a schematic set. This can be found [here](https://github.com/eldoriarpg/SchematicBrushReborn/wiki/Schematic-Set)
 
-You can also add some [flags](Brush-Flags) which change the behaviour of the brush
-
 ![space](http://chojo.u.catgirlsare.sexy/yZsxd5nh.png)
 
 ### Schematicbrush
@@ -15,7 +13,7 @@ Alias: `schbr`, `sbr`
 Arguments: `<schematic sets...> <flags>`
 Permission: `schematicbrush.brush.use`
 
-This command is the core of schematic brush. It allows you to create a schematic brush on a item.
+This command is the core of schematic brush. It allows you to create a schematic brush on a item. You need one or more schematic sets. You can also add some [flags](Brush-Flags) which change the behavior of the brush.
 
 ![space](http://chojo.u.catgirlsare.sexy/yZsxd5nh.png)
 
@@ -23,7 +21,7 @@ This command is the core of schematic brush. It allows you to create a schematic
 Alias: `schrbm` `sbrm`
 Permission: `schematicbrush.brush.use`
 
-This command allows you to modify your current equiped brush
+This command allows you to modify your current equiped brush.
 
 #### append
 Appends one or more schematic sets to your brush.
