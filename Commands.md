@@ -5,6 +5,8 @@ All commands have a rich tabcompletion which always helps you with building your
 
 For most of the commands you need to know how to define a schematic set. This can be found [here](https://github.com/eldoriarpg/SchematicBrushReborn/wiki/Schematic-Set)
 
+You can also add some [flags](Brush-Flags) which change the behaviour of the brush
+
 ![space](http://chojo.u.catgirlsare.sexy/yZsxd5nh.png)
 
 ### Schematicbrush
