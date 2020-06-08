@@ -60,7 +60,7 @@ The other way is the modify command:
 
 `/sbrm append "oak_1"`  
 
-This adds the schematic set with "oak_1" to our currently equipped brush.
+This adds the schematic set with "oak_1" to our currently equipped brush. Of course a brush can contain as many schematic sets as you want.
 
 ### But i don't want to write every single schematic by myself.
 
