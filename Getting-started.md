@@ -2,6 +2,24 @@ Welcome to our getting started page. I will provide a step by step introduction 
 
 ![space](http://chojo.u.catgirlsare.sexy/yZsxd5nh.png)
 
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [Our Schematics](#our-schematics)
+- [Our first Schematic Brush](#our-first-schematic-brush)
+    + [But what if I want to have more than one schematic?](#but-what-if-i-want-to-have-more-than-one-schematic-)
+    + [But i don't want to write every single schematic by myself.](#but-i-don-t-want-to-write-every-single-schematic-by-myself)
+- [Schematic Sets and Flags.](#schematic-sets-and-flags)
+- [Advanced Selectors](#advanced-selectors)
+    + [Regex](#regex)
+    + [Directory](#directory)
+    + [Preset](#preset)
+- [Brush flags](#brush-flags)
+- [Modify your brush](#modify-your-brush)
+- [How to save Schematic Sets as Presets](#how-to-save-schematic-sets-as-presets)
+- [CONGRATULATION](#congratulation)
+
+![space](http://chojo.u.catgirlsare.sexy/yZsxd5nh.png)
+
 # Installation
 
 To install schematic brush reborn just download the latest version from the [releases](https://github.com/eldoriarpg/SchematicBrushReborn/releases) or from [spigot](https://www.spigotmc.org/resources/79441/). We would also appreciate a review there if you like our work. Otherwise provide us some feedback via the discussion to make this plugin better to use.
