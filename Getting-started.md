@@ -1,4 +1,22 @@
-Welcome to our getting started page. I will provide a step by step introduction on how to use this plugin. I will only cover the new schematic set syntax here, since the legacy syntax is harder to understand.
+Welcome to out getting started page. I will provide a step by step introduction on how to use this plugin. I will only cover the new schematic set syntax here, since the legacy syntax is harder to understand.
+
+![space](http://chojo.u.catgirlsare.sexy/yZsxd5nh.png)
+
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [Our Schematics](#our-schematics)
+- [Our first Schematic Brush](#our-first-schematic-brush)
+    + [But what if I want to have more than one schematic?](#but-what-if-i-want-to-have-more-than-one-schematic-)
+    + [But i don't want to write every single schematic by myself.](#but-i-don-t-want-to-write-every-single-schematic-by-myself)
+- [Schematic Sets and Flags.](#schematic-sets-and-flags)
+- [Advanced Selectors](#advanced-selectors)
+    + [Regex](#regex)
+    + [Directory](#directory)
+    + [Preset](#preset)
+- [Brush flags](#brush-flags)
+- [Modify your brush](#modify-your-brush)
+- [How to save Schematic Sets as Presets](#how-to-save-schematic-sets-as-presets)
+- [CONGRATULATION](#congratulation)
 
 ![space](http://chojo.u.catgirlsare.sexy/yZsxd5nh.png)
 
@@ -13,19 +31,19 @@ Now just restart your server.
 
 # Configuration
 
-To get this plugin running is very easy. Everything is pre configured. The plugin loads schematics from your FAWE and WorldEdit folder if they exist. We also create a schematic folder inside schematic brush, which you can use as well. In the end it doesn't matter where you store your schematics. You can even add new folders to load from in the config.
+To get this plugin running is very easy. Its everything pre configured. We load schematic from your FAWE and WorldEdit folder if they exist. We also create a schematic folder inside schematic brush, which you can use as well. In the end it doesn't matter, where you store your schematics. You can even add new folders to load in the config.
 
-If you have equal directory names inside your schematic directories we suggest to set `pathSourceAsPrefix: true` to keep them separated. Otherwise we will merge them internally. If you set this to true you will first select the directory of your source.  
+If you have equal directory names inside your schematic directories we suggest to set `pathSourceAsPrefix: true` to keep them separated. Otherwise we will merge them. If you set this to true you will first select the directory of your source.  
 Eg.: You have a `tree` folder in your FAWE and WorldEdit directory you have to select them by typing `fawe/tree` or `we/tree`
 
 If you have operator permissions you can already use this plugin. Otherwise you will need the `schematicbrush.brush.use` permission to start using schematic brush. Maybe you also want `schematicbrush.preset.*` to create and modify presets (We will cover this here later).  
-To reload this plugin you will also need the `schematicbrush.admin.*` permission. An overview over all permissions can be found [here](Commands)
+To reload this plugin you will also need the `schematicbrush.admin.*` permission. A overview over all permissions can be found [here](Commands)
 
 ![space](http://chojo.u.catgirlsare.sexy/yZsxd5nh.png)
 
 # Our Schematics
 
-For the tutorial we assume that we have 12 schematics in two sub folders in one of our schematic directories.  
+For the tutorial we assume, that we have 12 schematics in two sub folders in one of our schematic directories.  
 We have the `acacia/` folder which contains these schematics:  
 `acacia_1`,`acacia_2`,`acacia_3`,`acacia_4`  
 And we have the `oak/` folder which contains these schematics:  
@@ -33,7 +51,7 @@ And we have the `oak/` folder which contains these schematics:
 Because we are a not so organized we have two schematics directly in our folder with the names:  
 `large_tree`, `small_tree`
 
-If you have a space in your schematic or folder name, it will be converted to a `_`.
+I you have a space in your schematic or folder name, it will be converted to a `_`.
 
 ![space](http://chojo.u.catgirlsare.sexy/yZsxd5nh.png)
 
@@ -62,7 +80,7 @@ The other way is the modify command:
 
 This adds the schematic set with "oak_1" to our currently equipped brush. Of course a brush can contain as many schematic sets as you want.
 
-### But I don't want to write every single schematic by myself.
+### But i don't want to write every single schematic by myself.
 
 I thought so too. That's why you can add a wildcard to a name. Lets discard our current brush by typing `/br none` and make a fresh start.
 
@@ -133,7 +151,7 @@ Now lets assume, that the `acacia` and `oak` folder are inside a tree directory.
 That's it. now we have a schematic set with all schematics inside the `tree` directory.
 
 ### Preset
-Later, I will show you how you can save your schematic sets as a preset to load them in an instant. You can use one or more presets in a brush. If you load a preset schematic set all flags for this set you set will be ignored. You will learn why in the preset chapter. So I assume, that I saved the schematic sets of the last brush with the preset name `trees` and want to use it now.  
+Later i will show you how you can save your schematic sets as a preset to load them in an instant. You can use one or more presets in a brush. If you load a preset schematic set all flags for this set you set will be ignored. You will learn why in the preset chapter. So I assume, that I saved the schematic sets of the last brush with the preset name `trees` and want to use it now.  
 `/sbr "preset:trees"`  
 Now we load all schematic sets inside this preset and assign it so our brush. And that's it we have the same schematic sets like we saved before.  
 Of course there is a short version too and we can just type:  
