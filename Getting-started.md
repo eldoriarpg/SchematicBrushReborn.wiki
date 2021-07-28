@@ -104,14 +104,14 @@ Now we created a schematic set with our 4 oak trees. Every time we paste them, t
 
 Now we can flip them too. This will increase the 16 trees again to 48. We do this in the same way like we did before for the rotation. We just have to apply a flip flag too.  
 
-`/sbr "oak_* -rotation:random -flip:random"  
+`/sbr "oak_* -rotation:random -flip:random"`  
 
 Now we created a new schematic set with our 4 oak trees but we rotate them in our four direction and flip them in three (None, North, East) random directions.
 
 Okay. I think we managed this. Now we want to create a forest with 75% oak trees and 25% acacia trees.  
 For this we need to define two schematic sets again:  
 
-`/sbr "oak_*" "acacia_*"  
+`/sbr "oak_*" "acacia_*"`  
 
 But now we have a ratio of 50/50. So we want to add a weight to the schematic sets. For this we need the weight flag. 
  
