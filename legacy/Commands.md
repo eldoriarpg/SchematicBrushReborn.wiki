@@ -14,7 +14,7 @@ Arguments: `<schematic sets...> <flags>`
 
 Permission: `schematicbrush.brush.use`
 
-This command is the core of schematic brush. It allows you to create a schematic brush on a item. You need one or more schematic sets. You can also add some [flags](Brush-Flags) which change the behavior of the brush.
+This command is the core of schematic brush. It allows you to create a schematic brush on a item. You need one or more schematic sets. You can also add some [flags](Brush-Flags.md) which change the behavior of the brush.
 
 ![space](http://chojo.u.catgirlsare.sexy/yZsxd5nh.png)
 
@@ -151,4 +151,3 @@ We store them to access them faster. Don't worry. this doesn't need much RAM.
 General information about the plugin.
 
 `sbra info`
-

@@ -37,7 +37,7 @@ If you have equal directory names inside your schematic directories we suggest t
 Eg.: You have a `tree` folder in your FAWE and WorldEdit directory you have to select them by typing `fawe/tree` or `we/tree`
 
 If you have operator permissions you can already use this plugin. Otherwise you will need the `schematicbrush.brush.use` permission to start using schematic brush. Maybe you also want `schematicbrush.preset.*` to create and modify presets (We will cover this here later).  
-To reload this plugin you will also need the `schematicbrush.admin.*` permission. An overview over all permissions can be found [here](Commands)
+To reload this plugin you will also need the `schematicbrush.admin.*` permission. An overview over all permissions can be found [here](Commands.md)
 
 ![space](http://chojo.u.catgirlsare.sexy/yZsxd5nh.png)
 
@@ -164,7 +164,7 @@ Of course there is a short version too and we can just type:
 To change the general behavior of a brush you can use brush flags.  
 You can add a offset with them, change the placement method or decide what should be replaced when you paste a schematic.
 
-To get a introduction into brush flag please look [here](Brush-Flags).
+To get a introduction into brush flag please look [here](Brush-Flags.md).
 
 ![space](http://chojo.u.catgirlsare.sexy/yZsxd5nh.png)
 
@@ -225,7 +225,7 @@ To get a list of all presets use the info command:
 `/sbrp list`
 
 **Modify and manage presets**
-Of course you can modify a preset after creation. This is documented [here](Commands#schematicbrushpreset). If you came to this point you will totally understand how it works. Its very similiar to the brush modification command.
+Of course you can modify a preset after creation. This is documented [here](Commands.md#schematicbrushpreset). If you came to this point you will totally understand how it works. Its very similiar to the brush modification command.
 
 ![space](http://chojo.u.catgirlsare.sexy/yZsxd5nh.png)
 
