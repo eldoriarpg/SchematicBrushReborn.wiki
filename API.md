@@ -570,11 +570,3 @@ private schematicBrushReborn sbr;
     }
 }
 ```
-
-
-
-## Requirements
-
-Spigot or Paper 1.13 and above.  
-Java 16 and above.  
-WorldEdit 7.0 or FAWE #388 or newer.  
