@@ -1,38 +1,49 @@
-The config is pretty simpel. You can find a explained version below. This is also the default config which will be created when you first install the plugin.
+The config is pretty simpel. You can find a explained version below. This is also the default config which will be
+created when you first install the plugin.
 
-If a schematic source is not found it will not fail the plugin loading. If you want to check if everything is loaded properly set debug to true and you will get a list of loaded directories on startup or reload.
+If a schematic source is not found it will not fail the plugin loading. If you want to check if everything is loaded
+properly set debug to true and you will get a list of loaded directories on startup or reload.
 
 ```yaml
-# Never change this!
-version: 2
-# Enable to get more information in our server console
-debug: false
-# Settings for selector
-selectorSettings:
-  # The character you want to use when entering a path
-  pathSeperator: /
-  # We prefix the path with the source of the path. Use this if you have directories with equal names in your sources.
+# Just dont touch this
+version: 4
+# The log level. A developer may ask you to change this
+debug: INFO
+# Define the sources where schematics are loaded from
+schematicConfig:
+  ==: sbrSchematicConfig
+  sources:
+  - ==: sbrSchematicSource
+    # The directory to load
+    path: SchematicBrushReborn/schematics
+    # prefix to use if pathSourceAsPrefix is true
+    prefix: sbr
+    # the path which should ne be loaded
+    excludedPath: []
+  - ==: sbrSchematicSource
+    path: FastAsyncWorldEdit/schematics
+    prefix: fawe
+    excludedPath: []
+  - ==: sbrSchematicSource
+    path: WorldEdit/schematics
+    prefix: we
+    excludedPath: []
+  # Seperator to use in tabl completion
+  pathSeparator: /
+  # Set to true to prefix directories with the source. Helpful when you have duplicated directory names in your sources.
   pathSourceAsPrefix: false
-# Manage which directories we use for schematic loading
-schematicSources:
-  # Directories we should search for schematics
-  scanPathes:
-    # Schematic brush directory
-    schematicBrush:
-      # path of directory. Seperate folder name with '/'
-      path: SchematicBrushReborn/schematics
-      # prefix. this is always required. Also when you set pathSourceAsPrefix to false.
-      prefix: sbr
-    fawe:
-      path: FastAsyncWorldEdit/schematics
-      prefix: fawe
-    worldEdit:
-      path: WorldEdit/schematics
-      prefix: we
-  # Define pathes which we should not scan inside the sources. Use the prefix to define the source.
-  # Use a '*' at the end to exlude all schematic in subfolders too.
-  excludedPathes:
-    - prefix/none
-# We will save your presets here
-presets:
-```
+general:
+  ==: sbrGeneralSettings
+  # Check for updates.
+  checkUpdates: true
+  # Enable preview by default when having the permission
+  previewDefault: true
+  # Show name of pasted schematic by default
+  showNameDefault: false
+  # Refresh interval of the render preview
+  previewRefreshInterval: 1
+  # Max ms the render process is allowed to take
+  maxRenderMs: 25
+  # The max size of schematics which should be rendered in blocks.
+  maxRenderSize: 2500
+  ```

@@ -1,51 +1,42 @@
-![## Description](http://chojo.u.catgirlsare.sexy/wHmbIpte.png)  
+![GitHub Workflow Status](https://img.shields.io/github/workflow/status/eldoriarpg/SchematicBrushReborn/Verify%20state?style=for-the-badge&label=Building)
+![GitHub Workflow Status](https://img.shields.io/github/workflow/status/eldoriarpg/SchematicBrushReborn/Publish%20to%20Nexus?style=for-the-badge&label=Publishing) \
+![Sonatype Nexus (Releases)](https://img.shields.io/nexus/maven-releases/de.eldoria/schematicbrushreborn-api?label=Release&logo=Release&server=https%3A%2F%2Feldonexus.de&style=for-the-badge)
+![Sonatype Nexus (Development)](https://img.shields.io/nexus/maven-dev/de.eldoria/schematicbrushreborn-api?label=DEV&logo=Release&server=https%3A%2F%2Feldonexus.de&style=for-the-badge)
+![Sonatype Nexus (Snapshots)](https://img.shields.io/nexus/s/de.eldoria/schematicbrushreborn-api?color=orange&label=Snapshot&server=https%3A%2F%2Feldonexus.de&style=for-the-badge) \
+[![wakatime](https://wakatime.com/badge/github/eldoriarpg/SchematicBrushReborn.svg)](https://wakatime.com/badge/github/eldoriarpg/SchematicBrushReborn)
 
-Schematic Brush Reborn is a complete new rewrite of the old [Schematic Brush](https://github.com/mikeprimm/SchematicBrush)
-which doesn't received any updates for version 1.13+.
+# Schematic Brush Reborn
 
-So we decided to write it new from scratch and make it even better than before. We added several new functionalities,
-which should make using schematic brushes easier.
+Schematic Brush Reborn is a revive of the old [Schematic Brush](https://github.com/mikeprimm/SchematicBrush).
 
-We added tabcomplete for nearly everything. You can start directly and learn from the plugin on the fly how to use it.
-We load schematics from our own schematic folder, of FAWE and World Edit. So we dont care, where you store your schematics.
-We support every schematic format which World Edit supports.
+However it is not really the old schematic brush and has a way better usability. It features several new features which
+will make creating Schematic Brushes as simple as possible!
 
-We allow you to save your favourite schematic sets as a preset.
-You can use them every time and even combine them with other presets.
+## Core Features
 
-![## Features](http://chojo.u.catgirlsare.sexy/64F0fGlX.png)  
+### Rich Text Editor UI
 
-+ Use schematics from your server as a world edit brush.
-+ Modify your current brush every time without creating a new one.
-+ Customize your brush with different flags
-+ Use weighted schematic sets to keep control of your schematics.
-+ Use random schematic sets to get more diversity.
-+ Save your favourite schematics sets as a set to use them everytime.
+Use the text editor to adjust your schematic brush blazingly fast. You dont need to remember commands anymore. Just
+click and it will happen!
 
-![## Requirements](http://chojo.u.catgirlsare.sexy/jtvCkmgC.png)  
+### Modify what and how you paste
 
-Spigot or Paper 1.13 and above.  
-Java 11 and above.  
-WorldEdit 7.1 and above.  
-FAWE is also supported, but on the current state pretty unstable.  
+Use the selectors to directly select only the schematics you want. Select them by name, directory or use a regex if you
+want.
 
-![## How does it work?](http://chojo.u.catgirlsare.sexy/V05UGdwq.png)  
+Full control how you paste. Use different placing methods, apply and offset, prevent block replacements.
 
-A schematic brush can contain one or more schematic sets. So a brush is a collection of one or more schematic sets.
+Want more diversity? Use the schematic modifier to apply different rotations or flips on your schematic.
 
-A schematic set is defined by a selector and several modifications of the schematic. The general syntax is:
+### Save what you need
 
-`<selector>@rotation!flip:weight`
+Save your favourite schematic sets as a preset to load them quickly when you need them again. You can have your own
+personal presets or share them globally with other users on your server.
 
-The modifiers are optional and the order doesn't matter.
+### Schematic preview
 
-The brush itself has some flags, which allows to set a place method, offset and replacement rules.
+See what you will paste before you paste. You can even adjust the rotation or the flip direction.
 
-`/sbr <schematic sets...> <flags...>`
+### Strong api
 
-You don't have to remember any of this. The plugin features a rich tabcomplete, which supports you all the time.
-
-![autocomplete image](http://chojo.u.catgirlsare.sexy/WJ3Eh7N2.png)  
-
-We also track your schematic, preset and directory names. We can complete everything for you.
-
+You miss something? Use the api to add your own schematic modifier or selectors. See the wiki for a example.
