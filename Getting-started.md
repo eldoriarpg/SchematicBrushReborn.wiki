@@ -13,7 +13,7 @@ cover the new schematic set syntax here, since the legacy syntax is harder to un
 
 Spigot or Paper 1.13 and above.  
 Java 16 and above.  
-WorldEdit 7+ or FAWE #388+.
+WorldEdit 7+ or FAWE #388+.\
 [ProtocolLib](https://www.spigotmc.org/resources/1997/) (Optional, but hightly recommended)
 
 **Explanation**
