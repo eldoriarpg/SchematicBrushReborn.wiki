@@ -19,12 +19,14 @@ will make creating Schematic Brushes as simple as possible!
 Use the text editor to adjust your schematic brush blazingly fast. You dont need to remember commands anymore. Just
 click and it will happen!
 
+![A brush with one schematic set and several placement modifiers](https://imgur.com/rNMtrDF.png "Brush preview")
+
 ### Modify what and how you paste
 
 Use the selectors to directly select only the schematics you want. Select them by name, directory or use a regex if you
 want.
 
-Full control how you paste. Use different placing methods, apply and offset, prevent block replacements.
+Full control how you paste. Use different placing methods, apply an offset, prevent block replacements.
 
 Want more diversity? Use the schematic modifier to apply different rotations or flips on your schematic.
 

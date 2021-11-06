@@ -1,11 +1,8 @@
-
-Welcome to our getting started page. I will provide a step by step introduction on how to use this plugin. I will only
-cover the new schematic set syntax here, since the legacy syntax is harder to understand.
-
-<!--ToC-->
 * [Installation](#installation)
 * [Configuration](#configuration)
 * [Using Schematic Brush](#using-schematic-brush)
+
+Welcome to our getting started page. I will provide a step by step introduction on how to use this plugin.
 
 # Installation
 
@@ -54,9 +51,11 @@ Use `/sbr` to open the Brush Editor  (If you already have a SchematicBrush in yo
 this brush). The editor is a clickable TextUI. Everything within `[]` is a button and you can click it. Some of the will
 suggest Commands and some other will directly change things.
 
+you can also hover over the settings and buttons to get a short description of the setting.
+
 ![Editor image](https://imgur.com/u18yXEC.png)
 
-The First entry are your Schematic sets. These are emtpy, but we will change this soon.
+The First entry contains your Schematic sets. These are emtpy, but we will change this now.
 
 Click on `[Add]` to add your first schematic set.
 
@@ -84,12 +83,22 @@ The `placement` decides how the schematic is pasted. Try them out and see how th
 
 `ReplaceAll` will make the brush to replace blocks. otherwise only air is replaced.
 
-You can now save your currently used Schematic Sets via the `[Save]` button or use the `[Bind]` button to apply the
+You can now save your currently used Schematic Sets as a preset via the `[Save]` button or use the `[Bind]` button to apply the
 brush on the tool in your hand.
 
 When saving a preset you can add `-g` at the end to save your preset globally. Once you saved a preset you can add it by
 clicking on `[Add Preset]`.
 
-When you recently added schematics after defining your schematic sets use the `Refresh Schematics` button to reload your Schematic Sets.
+When you recently added schematics after defining your schematic sets use the `Refresh Schematics` button to reload your
+Schematic Sets. When you want to refresh the schematics on your current brush use `/sbr refreshSchematics`
+
+While holding the brush you can still modify what the brush will do in the next paste. This is especially usefull when
+the preview `/sbrs preview true` is active (This currently works only with WorldEdit).\
+- Shift the rotation with left click.
+- Shift the flip with left click and sneak.
+- Skip the next schematic by switching the brush to the off hand .
+- Shift the offset with shift while switching the brush to the off hand.
+
+_Note: You can only shift the values when you are using multiple values. E.g. Random or list modifiers._
 
 Now you know everything you need to know to use this tool and make you build faster!
