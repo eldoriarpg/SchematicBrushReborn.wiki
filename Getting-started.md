@@ -1,23 +1,11 @@
+
 Welcome to our getting started page. I will provide a step by step introduction on how to use this plugin. I will only
 cover the new schematic set syntax here, since the legacy syntax is harder to understand.
 
-![space](http://chojo.u.catgirlsare.sexy/yZsxd5nh.png)
-
-- [Installation](#installation)
-- [Configuration](#configuration)
-- [Our Schematics](#our-schematics)
-- [Our first Schematic Brush](#our-first-schematic-brush)
-    + [But what if I want to have more than one schematic?](#but-what-if-i-want-to-have-more-than-one-schematic-)
-    + [But i don't want to write every single schematic by myself.](#but-i-don-t-want-to-write-every-single-schematic-by-myself)
-- [Schematic Sets and Flags.](#schematic-sets-and-flags)
-- [Advanced Selectors](#advanced-selectors)
-    + [Regex](#regex)
-    + [Directory](#directory)
-    + [Preset](#preset)
-- [Brush flags](#brush-flags)
-- [Modify your brush](#modify-your-brush)
-- [How to save Schematic Sets as Presets](#how-to-save-schematic-sets-as-presets)
-- [CONGRATULATION](#congratulation)
+<!--ToC-->
+* [Installation](#installation)
+* [Configuration](#configuration)
+* [Using Schematic Brush](#using-schematic-brush)
 
 # Installation
 
