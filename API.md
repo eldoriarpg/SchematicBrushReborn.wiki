@@ -5,7 +5,7 @@
 
 # Project setup
 
-To add selectors or modifiert to schematic brush some project setup is required.
+To add selectors or modifier to schematic brush some project setup is required.
 
 ## Dependency
 
