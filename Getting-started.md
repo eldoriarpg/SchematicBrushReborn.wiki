@@ -11,7 +11,7 @@ Welcome to our getting started page. I will provide a step by step introduction 
 Spigot or Paper 1.13 and above.  
 Java 16 and above.  
 WorldEdit 7+ or FAWE #388+.\
-[ProtocolLib](https://www.spigotmc.org/resources/1997/) (Optional, but hightly recommended)
+[ProtocolLib](https://www.spigotmc.org/resources/1997/) (Optional, but highly recommended)
 
 **Explanation**
 
