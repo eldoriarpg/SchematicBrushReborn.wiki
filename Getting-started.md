@@ -92,8 +92,8 @@ clicking on `[Add Preset]`.
 When you recently added schematics after defining your schematic sets use the `Refresh Schematics` button to reload your
 Schematic Sets. When you want to refresh the schematics on your current brush use `/sbr refreshSchematics`
 
-While holding the brush you can still modify what the brush will do in the next paste. This is especially usefull when
-the preview `/sbrs preview true` is active (This currently works only with WorldEdit).\
+While holding the brush you can still modify what the brush will do in the next paste. This is especially useful when
+the preview `/sbrs preview true` is active.
 - Shift the rotation with left click.
 - Shift the flip with left click and sneak.
 - Skip the next schematic by switching the brush to the off hand .
