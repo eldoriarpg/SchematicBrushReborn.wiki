@@ -1,6 +1,6 @@
 ![Sonatype Nexus (Releases)](https://img.shields.io/nexus/maven-releases/de.eldoria/schematicbrushreborn-api?label=Release&logo=Release&server=https%3A%2F%2Feldonexus.de&style=for-the-badge)
 ![Sonatype Nexus (Development)](https://img.shields.io/nexus/maven-dev/de.eldoria/schematicbrushreborn-api?label=DEV&logo=Release&server=https%3A%2F%2Feldonexus.de&style=for-the-badge)
-![Sonatype Nexus (Snapshots)](https://img.shields.io/nexus/s/de.eldoria/schematicbrushreborn-api?color=orange&label=Snapshot&server=https%3A%2F%2Feldonexus.de&style=for-the-badge) \
+![Sonatype Nexus (Snapshots)](https://img.shields.io/nexus/s/de.eldoria/schematicbrushreborn-api?color=orange&label=Snapshot&server=https%3A%2F%2Feldonexus.de&style=for-the-badge)
 
 
 # Project setup
@@ -568,10 +568,10 @@ Once you have done this you just need to register it with a key. This key can th
 retrieve the instance of your registered `SchematicCache`.
 ```java
 public class MySchematicBrushExtension extends JavaPlugin {
-private schematicBrushReborn sbr;
+private SchematicBrushReborn sbr;
 
     public void onEnable() {
-        sbr = (SchematicBrushReborn) getPluginManager().getPlugin("SchematicBrushReborn");
+        sbr = SchematicBrushReborn.instance();
         
         sbr.schematics().register(Nameable.of("my_key"), new MySchematicCache());
 
