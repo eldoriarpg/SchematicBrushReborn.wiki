@@ -41,7 +41,7 @@ dependencies {
 ## Configure Project
 
 Now you have the schematic brush api in your project with the `eldo-util`. These are needed in order to register and
-parse new stuff.
+parse new stuff. Schematic brush also provides the adventure api and a message blocker api. If you want to you them, you will have to relocate them as well
 
 Please do not include the utilities in your project, but you will need to relocate them, since you will use the one
 shaded into schematic brush.
@@ -50,7 +50,10 @@ In gradle we use the shadowPlugin for this.
 
 ```kotlin
 shadowJar {
-    relocate("de.eldoria.eldoutilities", "de.eldoria.schematicbrush.libs.eldoutilities")
+    relocate("de.eldoria.eldoutilities",  "de.eldoria.schematicbrush.libs.eldoutilities")
+    relocate("de.eldoria.messageblocker", "de.eldoria.schematicbrush.libs.messageblocker")
+    relocate("net.kyori", "de.eldoria.schematicbrush.libs.kyori")
+
     mergeServiceFiles()
 }
 ```
