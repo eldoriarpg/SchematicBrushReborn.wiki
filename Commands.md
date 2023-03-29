@@ -54,3 +54,6 @@ Use `/sbrbp` to manage your brush presets.
 | schematicbrush.admin.reload | Reload the plugin configuration `/sbra reload`. |
 | schematicbrush.admin.reloadcache | To reload the schematic cache. |
 | schematicbrush.admin.debug | To create debug pastes for bugreports. |
+| schematicbrush.admin.restartrendering | To restart the rendering. |
+| schematicbrush.admin.migrate | To migrate to another storage method. |
+
