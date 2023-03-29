@@ -9,6 +9,10 @@ Use `/sbr` to create a new brush builder.
 This will also load the brush in your hand if you hold a Schematic Brush. Remember to bind the edited brush again to
 change the settings.
 
+### Unbinding a brush
+
+Use the world edit commands `/none` or `/unbind`. (Commands might or might not be available based on the world edit version)
+
 ### Refresh the schematics of your brush
 
 Use `/sbr reloadSchematics` to reload the schematics selected by your schematic sets.
@@ -19,16 +23,24 @@ Use `/sbrp` to manage your presets.
 
 ### Manage your brush presets
 
-Use `/sbrpb` to manage your brush presets.
+Use `/sbrbp` to manage your brush presets.
 
 
-### Some more notable commands
+### Some more notable user commands
 
-- `/sbrs preview <state>` to enable or disable schematic preview.
-- `/sbrs showNames <state>` to enable or disable printing the name of the pasted schematic
+- `/sbrs preview enable [state]` to enable or disable schematic preview. Leave state empty to toggle.
+- `/sbrs preview subscribe/unsubscribe <player>` to see the preview of another player. This will disable your own preview.
+- `/sbrs showNames <state> [channel]` to enable or disable printing the name of the pasted schematic
+
+- `/sbrm next/previous` Switch to the next or previous schematic. Mainly exists for the [companion mod](https://modrinth.com/mod/schematic-brush-reborn-2-mod)
+- `/sbrm selection` choose another selection mode for the next schematic.
+
+### Some more notable admin commands
+
 - `/sbra reload` to reload plugin configuration.
 - `/sbra reloadcache` to reload the schematic cache
 - `/sbra debug` to create debug pastes for the plugin
+- `/sbra restartRendering` to restart the rendering worker in case the rendering breaks
 
 ## Permissions
 
