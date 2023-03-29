@@ -31,7 +31,6 @@ Use `/sbrbp` to manage your brush presets.
 - `/sbrs preview enable [state]` to enable or disable schematic preview. Leave state empty to toggle.
 - `/sbrs preview subscribe/unsubscribe <player>` to see the preview of another player. This will disable your own preview.
 - `/sbrs showNames <state> [channel]` to enable or disable printing the name of the pasted schematic
-
 - `/sbrm next/previous` Switch to the next or previous schematic. Mainly exists for the [companion mod](https://modrinth.com/mod/schematic-brush-reborn-2-mod)
 - `/sbrm selection` choose another selection mode for the next schematic.
 
